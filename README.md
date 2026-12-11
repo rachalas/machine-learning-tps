@@ -17,7 +17,7 @@ A collection of practical assignments completed as part of the Machine Learning 
 ### Lab 3
 - Assignment: TP 3
 - Materials: PDF, source code, dataset
-- Status: In progress
+- Status: Completed
 
 ## Technologies
 - Python
@@ -30,7 +30,7 @@ A collection of practical assignments completed as part of the Machine Learning 
 machine-learning-tps/
 ├── Lab1/
 │   ├── LAB1.pdf
-│   ├── Untitled.ipynb
+│   ├── Lab1.ipynb
 │   └── heart_disease_uci.csv
 ├── Lab2/
 │   ├── LAB2 Full.pdf
